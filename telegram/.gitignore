@@ -1,0 +1,5 @@
+.env
+*.session
+*.session-journal
+uploaded_videos.txt
+__pycache__/
